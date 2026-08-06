@@ -62,13 +62,13 @@ class RAGNodes:
 
     def _build_agent(self):
         """ReAct agent with tools"""
-        tools = self._build_tools()
+        tools = [self._build_tools()[0]]
         system_prompt = (
             "You are a helpful RAG agent. "
             "Prefer 'retriever' for user-provided docs; use 'wikipedia' for general knowledge. "
             "Return only the final useful answer."
         )
-        self._agent = create_agent(self.llm, tools=tools,system_prompt=system_prompt)
+        self._agent = create_agent(model=self.llm, tools=tools,system_prompt=system_prompt)
 
     def generate_answer(self, state: RAGState) -> RAGState:
         """

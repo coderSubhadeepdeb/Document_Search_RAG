@@ -7,12 +7,12 @@ from langchain_community.vectorstores import FAISS
 class VectorStore:
     def __init__(self):
         self.embeddings = HuggingFaceEmbeddings(
-            model = "sentence-transformers/all-MiniLM-L6-v2"
+            model_name = "sentence-transformers/all-MiniLM-L6-v2"
         )
         self.vectorstore = None
         self.retriever = None
 
-    def create_vectorStore(self, documents: List[Document]):
+    def create_vectorstore(self, documents: List[Document]):
         self.vectorstore = FAISS.from_documents(documents, self.embeddings)
         self.retriever = self.vectorstore.as_retriever(
             search_kwargs={"k": 4}
