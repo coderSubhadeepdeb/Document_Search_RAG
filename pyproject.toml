@@ -10,6 +10,7 @@ dependencies = [
     "ipykernel>=7.3.0",
     "langchain>=0.3.27",
     "langchain-community>=0.3.27",
+    "langchain-huggingface>=0.1.0",
     "langchain-openai>=0.3.30",
     "langgraph>=0.6.5",
     "openai>=1.99.9",
@@ -17,6 +18,9 @@ dependencies = [
     "pypdf>=6.0.0",
     "python-dotenv>=1.1.1",
     "requests>=2.32.4",
+    "sentence-transformers>=3.0.0",
     "streamlit>=1.48.1",
+    "torch>=2.7.0",
+    "transformers>=4.54.0",
     "wikipedia>=1.4.0",
 ]

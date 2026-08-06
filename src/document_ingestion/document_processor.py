@@ -49,7 +49,7 @@ class DocumentProcessor:
                 if path.is_dir():  # Folder full of PDFs
                     docs.extend(self.load_from_pdf_dir(path))
                 elif path.suffix.lower() == ".pdf":  # Handles a single PDF file
-                    docs.extend(self.load_from_single_pdf(path))
+                    docs.extend(self.load_from_pdf(path))
                 elif path.suffix.lower() == ".txt":  # Handles a single TXT file
                     docs.extend(self.load_from_txt(path))
                 else:
